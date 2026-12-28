@@ -653,7 +653,7 @@ services:
       - "9411:9411"
 
   otel-collector:
-    image: otel/opentelemetry-collector:0.67.0
+    image: otel/opentelemetry-collector-contrib:0.167.0
     restart: always
     command: ["--config=/etc/otel-collector-config.yaml"]
     volumes:
@@ -696,7 +696,7 @@ services:
       - /var/lib/docker/:/var/lib/docker:ro
 
   influxdb:
-    image: influxdb:2.7
+    image: influxdb:2.10.3
     container_name: influxdb
     ports:
       - "8086:8086"
