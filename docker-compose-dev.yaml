@@ -540,7 +540,7 @@ services:
       - "9411:9411"
 
   otel-collector:
-    image: otel/opentelemetry-collector:0.67.0
+    image: otel/opentelemetry-collector-contrib:0.167.0
     restart: always
     command: ["--config=/etc/otel-collector-config.yaml"]
     volumes:
